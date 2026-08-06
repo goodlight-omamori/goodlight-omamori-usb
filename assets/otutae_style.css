@@ -1,0 +1,60 @@
+/* 全体の基本設定 */
+body {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  background-color: #f7f5f0;   /* 生成り色 */
+  color: #333;
+  line-height: 1.9;            /* ゆったり行間 */
+  margin: 0;
+  padding: 0;
+}
+
+/* ここに追加すると美しい */
+.column p {
+  line-height: 1.9;
+  margin-bottom: 1.3em;
+}
+
+/* ★ここに追加★ */
+.column h2 {
+  margin-top: 2.2em;
+  margin-bottom: 1.2em;
+}
+
+/* セクションの余白 */
+section {
+  max-width: 820px;            /* 読みやすい横幅 */
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* 見出し */
+h1, h2 {
+  color: #4a6f5a;              /* 静かな緑 */
+  font-weight: normal;
+  margin-bottom: 20px;
+}
+
+/* リンク */
+a {
+  color: #3b6f62;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* フッター */
+footer {
+  text-align: center;
+  padding: 30px 0;
+  color: #666;
+  font-size: 0.9em;
+}
+
+/* 区切り線 */
+hr {
+  border: none;
+  border-top: 1px solid #dcd7c9;
+  margin: 40px 0;
+}
