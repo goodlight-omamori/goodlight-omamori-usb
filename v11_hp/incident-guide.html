@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>インシデント一般的対応策｜グッドライトお守りソフト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+  <section class="card">
+    <div class="back-bar">
+      <a class="btn btn-sub" href="index.html">← お伝え板へ戻る</a>
+      <button class="btn no-print" type="button" onclick="window.print()">印刷／PDF保存</button>
+    </div>
+    <h1>情報流出疑念発出時の対応参考資料（医療機関向け）</h1>
+    <div class="warn"><strong>0. 位置づけ：</strong>赤色警告や外部通知時の初動を考える一般参考資料です。施設固有の手順書・ベンダー・フォレンジック・弁護士を最優先してください。</div>
+    <h2>1. できること・できないこと</h2>
+    <ul>
+      <li><strong>できること：</strong>カナリア長屋の改竄・不審操作の早期感知、揺らぎの三進法的数値化、赤色警告による注意喚起。</li>
+      <li><strong>できないこと：</strong>漏えい確定・範囲特定、USB未挿し端末やクラウド事業環境側の直接感知。</li>
+    </ul>
+    <h2>2. 赤色警告が出たとき（最初の15分）</h2>
+    <ol>
+      <li>慌てて操作を重ねず、画面内容と時刻を記録（可能なら撮影）。</li>
+      <li>対象PCをネットワークから切り離す（LAN抜線・Wi-Fiオフ等、施設規定に従う）。</li>
+      <li>電源断・再起動は専門家指示があるまで控える（メモリ保全・施設規定優先）。</li>
+      <li>システム管理者へ即時連絡（夜間は当直責任者→管理者）。</li>
+      <li>他PC・共有フォルダ・バックアップへの波及確認を依頼。</li>
+      <li>診療影響時は紙運用・BCPへ切替。</li>
+    </ol>
+    <h2>3. 証拠保全・USB健全性・調査</h2>
+    <p>警告画面写真、時刻、職員、直前作業を記録し、上書き・削除は禁止。③USBの現物確認やログ・フォレンジックは専門家・クラウド事業者と連携します。</p>
+    <h2>4. 報告・通知の目安（要最新確認）</h2>
+    <p>要配慮個人情報の漏えい等のおそれがある場合、法令・最新ガイドラインに基づき個人情報保護委員会（速報・確報）、厚労省連絡体制、警察・IPA・JPCERT/CC、ベンダー・保険会社へ確認・相談してください。</p>
+    <h2>5. 連絡先記入欄（院内事前記入）</h2>
+    <table>
+      <thead><tr><th>区分</th><th>担当者・窓口</th><th>電話（昼）</th><th>電話（夜間・休日）</th></tr></thead>
+      <tbody>
+        <tr><td>院内システム管理者</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>当直責任者</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>院長・事務長</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>システムベンダー</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>フォレンジック事業者</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>クラウド事業者サポート</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>顧問弁護士</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+        <tr><td>所轄警察（サイバー窓口）</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td></tr>
+      </tbody>
+    </table>
+    <h2>6. 記録シート</h2>
+    <textarea class="form-textarea" placeholder="発生日時／発見者・所属／警告画面内容／対象PC・場所／直前作業／遮断時刻・実施者／連絡先・時刻／③確認結果／備考（患者情報・職員名・PC名はマスキング）"></textarea>
+    <div class="foot"><a href="index.html">お伝え板へ戻る</a></div>
+  </section>
+</div>
+</body>
+</html>

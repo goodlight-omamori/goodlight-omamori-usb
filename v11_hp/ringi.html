@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>お守りUSB導入稟議書｜グッドライトお守りソフト</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrap">
+  <section class="card">
+    <div class="back-bar">
+      <a class="btn btn-sub" href="index.html">← お伝え板へ戻る</a>
+      <button class="btn no-print" type="button" onclick="window.print()">印刷／PDF保存</button>
+    </div>
+    <span class="badge">検討段階の案</span>
+    <h1>お守りUSB導入稟議書（兼・発注意図確認書）</h1>
+    <table>
+      <tr><th>文書番号・作成日</th><td><div class="inline-group"><input class="form-input" type="text" placeholder="GL-RINGI-001" style="max-width:220px"><input class="form-input" type="date" style="max-width:180px"></div></td></tr>
+      <tr><th>申請区分</th><td><div class="inline-group"><label><input type="radio" name="rtype"> 初回導入（E案・検討案）</label><label><input type="radio" name="rtype"> リピート頒布（赤色警告後・検討案）</label></div></td></tr>
+      <tr><th>医療機関名</th><td><input class="form-input" type="text"></td></tr>
+      <tr><th>所在地・連絡先</th><td><div class="inline-group"><input class="form-input" type="text" placeholder="〒 / 住所" style="flex:2"><input class="form-input" type="text" placeholder="TEL" style="flex:1"></div></td></tr>
+      <tr><th>導入部署・対象PC</th><td><input class="form-input" type="text" placeholder="部署名" style="margin-bottom:6px"><div class="inline-group"><label><input type="checkbox"> 医事</label><label><input type="checkbox"> 看護</label><label><input type="checkbox"> 事務</label><label><input type="checkbox"> その他 <input class="form-input" type="text" style="width:140px"></label></div></td></tr>
+      <tr><th>責任者・担当・Mail</th><td><div class="inline-group"><input class="form-input" type="text" placeholder="責任者"><input class="form-input" type="text" placeholder="担当者"><input class="form-input" type="email" placeholder="メール"></div></td></tr>
+      <tr><th>初回管理番号（リピート時）</th><td><input class="form-input" type="text"></td></tr>
+    </table>
+    <h2>確認・同意チェック欄</h2>
+    <ul class="check-list">
+      <li><label><input type="checkbox"> <span>補助ツールであり、完全な防御・漏えい確定・範囲特定を保証しないことを理解した。</span></label></li>
+      <li><label><input type="checkbox"> <span>院内対策・BCP・施設固有の「警告後→行動手順書」を優先する。</span></label></li>
+      <li><label><input type="checkbox"> <span>原則1施設1セットとし、夜勤帯は引き継ぎ手順で対応する。</span></label></li>
+      <li><label><input type="checkbox"> <span><a href="disclaimer.html">免責条項（V11）</a>を確認し、運用・保管責任が自施設にあることに同意する。</span></label></li>
+      <li><label><input type="checkbox"> <span>赤色警告後は再使用せず、リピート時はマスキング済みの注意勧告画面写真を提出する。</span></label></li>
+    </ul>
+    <h2>院内決裁・GL受付欄</h2>
+    <table>
+      <thead><tr><th>役割</th><th>氏名</th><th>承認印／サイン</th><th>日付</th></tr></thead>
+      <tbody>
+        <tr><td>起案者</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="date"></td></tr>
+        <tr><td>部門長・事務長</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="date"></td></tr>
+        <tr><td>院長</td><td><input class="form-input" type="text"></td><td><input class="form-input" type="text"></td><td><input class="form-input" type="date"></td></tr>
+      </tbody>
+    </table>
+    <div class="foot"><a href="index.html">お伝え板へ戻る</a></div>
+  </section>
+</div>
+</body>
+</html>
